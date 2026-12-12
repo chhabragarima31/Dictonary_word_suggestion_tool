@@ -1,0 +1,6 @@
+word,definition
+"Java","A high-level, object-oriented programming language."
+"JDBC","Java Database Connectivity."
+"Thread","A lightweight unit of execution."
+"Stream","A sequence of elements supporting aggregate operations."
+"Lambda","An anonymous function used to implement a functional interface."
