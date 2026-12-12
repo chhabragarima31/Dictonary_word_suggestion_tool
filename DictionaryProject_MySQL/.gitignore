@@ -1,0 +1,7 @@
+out/
+out-test/
+target/
+backup/
+dictionary.csv
+.idea/
+*.iml
